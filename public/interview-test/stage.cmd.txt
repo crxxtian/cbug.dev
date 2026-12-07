@@ -1,0 +1,3 @@
+@echo off
+rem TH interview validation fixture; downloaded as data.
+echo TH-INTERVIEW-TEST-2026
